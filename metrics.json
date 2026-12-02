@@ -1,0 +1,18 @@
+{
+  "model_name": "RandomForest | multi-hot symptoms",
+  "calibration": "sigmoid",
+  "n_classes": 30,
+  "dataset_rows": 25000,
+  "dev_rows": 21428,
+  "test_rows": 3572,
+  "inputs": [
+    "Symptoms",
+    "Age",
+    "Gender"
+  ],
+  "sklearn_version": "1.9.1",
+  "csv_md5": "8c2c26f1fb89405c724c713edcb69896",
+  "test_accuracy": 0.032474804031354984,
+  "test_macro_f1": 0.0182083325737508,
+  "chance_accuracy": 0.03333333333333333
+}
