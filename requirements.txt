@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+scikit-learn>=1.4
+matplotlib
+seaborn
+joblib
+streamlit>=1.40
+jupyter
+streamlit-mic-recorder
+SpeechRecognition
+pytest
